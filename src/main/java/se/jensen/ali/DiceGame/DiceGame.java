@@ -8,7 +8,7 @@ public class DiceGame {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
 
-        System.out.println("=== VÄLKOMMEN TILL TÄRNINGSSPELET ===");
+        System.out.println("=== VÄLKOMMEN TILL TRÄNINGSSPELET ===");
 
         // Skapa spelare 1
         System.out.println("\n--- Spelare 1 ---");
@@ -30,7 +30,7 @@ public class DiceGame {
 
         while (playing) {
             System.out.println("\n--- MENY ---");
-            System.out.println("play - Båda spelarna slår tärning två gånger");
+            System.out.println("play - Båda spelarna slår träning två gånger");
             System.out.println("quit - Avsluta spelet");
             System.out.print("Vad vill du göra? ");
             String choice = scanner.nextLine().toLowerCase();
@@ -42,7 +42,7 @@ public class DiceGame {
                     break;
 
                 case "quit":
-                    System.out.println("Tack för spelet! Hej då!");
+                    System.out.println("Tack för spelet! Hej då! Välkommen Åter");
                     playing = false;
                     break;
 
@@ -63,7 +63,7 @@ public class DiceGame {
         player2.resetScore();
 
         // Spelare 1 kastar tärning två gånger
-        System.out.println(player1.getFullName() + " kastar tärning...");
+        System.out.println(player1.getFullName() + " kastar träning...");
         int roll1_1 = random.nextInt(1, 7);
         int roll1_2 = random.nextInt(1, 7);
 
@@ -76,7 +76,7 @@ public class DiceGame {
         System.out.println("Total poäng: " + player1.getScore());
 
         // Spelare 2 kastar tärning två gånger
-        System.out.println("\n" + player2.getFullName() + " kastar tärning...");
+        System.out.println("\n" + player2.getFullName() + " kastar träning...");
         int roll2_1 = random.nextInt(1, 7);
         int roll2_2 = random.nextInt(1, 7);
 
@@ -94,9 +94,9 @@ public class DiceGame {
         System.out.println(player2.getFullName() + ": " + player2.getScore() + " poäng");
 
         if (player1.getScore() > player2.getScore()) {
-            System.out.println("🎉 " + player1.getFullName() + " vinner matchen! 🎉");
+            System.out.println("Grattis " + player1.getFullName() + " vinner matchen! Brajobat ");
         } else if (player2.getScore() > player1.getScore()) {
-            System.out.println("🎉 " + player2.getFullName() + " vinner matchen! 🎉");
+            System.out.println("Grattis " + player2.getFullName() + " vinner matchen! Brajobat ");
         } else {
             System.out.println("🤝 Oavgjort! 🤝");
         }
